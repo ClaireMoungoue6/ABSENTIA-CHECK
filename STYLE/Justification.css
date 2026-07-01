@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    color: #000000;
+ }
+ 
+ body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+    padding: 20px 45px 20px 20px;
+    min-height: 110vh;
+    padding-left: 345px;
+    
+ 
+ }
+ 
+ .sidebar{
+   width: 345px;
+   position: fixed;
+   left: 0;
+   top: 0;
+   height: 100%;
+   background: linear-gradient(135deg, rgb(107, 5, 145),rgb(225, 37, 200));
+   z-index: 100;
+}
+
+.sidebar-menu  ul li{
+ margin-top: 35px;
+
+}
+
+.sidebar-brand  h2 {
+ margin-top: 07px;
+ margin-left: -10px;
+}
+
+.sidebar-brand{
+   height: 80px;
+   padding: 1rem 0rem 1rem 2rem;
+   color: #ffffff;
+}
+
+.sidebar-menu{
+   margin-top: 1rem;
+   color: rgb(59, 5, 59);
+}
+.sidebar-brand span{
+   height: 90px;
+   padding: inline-block;
+   padding-right: 1rem;
+}
+.sidebar-menu li{
+   width: 100%;
+   margin-bottom: 1.3rem;
+   padding-left: 1rem;
+}
+.sidebar-menu a {
+   padding-left: 1rem;
+   display: block;
+   color: #fff;
+   font-size: 1.1rem;
+}
+
+.sidebar-menu a.active {
+       background:#fff;
+       padding-top: 1rem;
+       padding-bottom: 1rem;
+       color: #DD2F6E;
+       border-radius: 30px 0px 0px 30px;
+       height: 70px;
+}
+.sidebar-menu a span :first-child {
+   font-size: 1.5rem;
+   padding-right: 2rem;
+}
+
+.sidebar-menu{
+   margin-top: 0rem;
+}
+ .navbar {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: first baseline;
+    width: 600px;
+    box-sizing: border-box;
+    backdrop-filter: blur(20px);
+    border-radius: 16px;
+    border: rgb(107, 5, 145) 2px solid;
+ 
+ }
+ 
+ .navbar .aj {
+    background-color:transparent;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    display: flex;
+    font-size: 1.5em;
+    padding-left: 35%;
+    border-radius: 16px;
+ }
+ 
+ .navbar .aj a {
+    color: #000000;
+    align-items: center;
+ }
+ 
+ .navbar .navlinks {
+    padding-left: 60px;
+    padding-top: 20px;
+ }
+ 
+ .navbar .navlinks .input-box input {
+    background-color: transparent;
+    width: 480px;
+    margin: 20px 0;
+    height: 30px;
+    padding-left: 5px; 
+    border-radius: 40px;
+    border: #6b0d5d  1px solid;
+    border-radius: 10px;
+ }
+ 
+ .navbar .navlinks form .btn {
+    margin-left: 295px;
+    margin-bottom: 20px;
+ 
+ }
+ 
+ .navbar .navlinks form .btn button {
+    width: 90px;
+    height: 30px;
+    border-radius: 40px;
+ }
+ 
+ #green {
+    background-color: greenyellow;
+    border: none;
+    color: rgb(14, 14, 13);
+    border-radius: 10px;
+ }
+ 
+ #red {
+    background-color: rgb(196, 25, 25);
+    border: none;
+    color: rgb(14, 14, 13);
+    border-radius: 10px;
+ }
+ 
+ #choix {
+    width: 480px;
+    height: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: #d8cfcf  1px solid;
+    border-radius: 10px;
+ }
+ .navbar .aj {
+display: flex;
+align-items: center;
+width: 100%;
+
+ }
+ 
+ 

@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    color: #000;
+}
+
+body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 150vh;
+   color: rgb(8, 8, 63);
+   background-color: rgba(0, 0, 0,0.758);
+
+
+}
+.navbar{
+   position: absolute; 
+   display: flex;
+   flex-direction: column ;
+   align-items:first baseline;
+   width: 500px;
+   box-sizing: border-box;
+   border: #000000 2px solid;
+   background-color: #834e4e;
+}
+ 
+.navbar .aj{
+   background-color: rgb(11, 26, 44);
+   width: 100%;
+   height: 50px;
+   align-items: center;
+   display: flex;
+   font-size: 1.5em;
+   padding-left: 10px;
+}
+.navbar .aj a{
+   color: #fff;
+}
+
+ .navbar .navlinks{
+ padding-left: 10px;
+ padding-top: 20px;
+ }
+
+ .navbar .navlinks .input-box input{
+   background-color:transparent;
+   width: 480px;
+   margin: 10px 0;
+   height: 30px;
+   padding-left: 5px;
+   border-radius: 10px;
+   color: rgb(12, 12, 12);
+   border: #d8cfcf 1px solid;
+ }
+ .navbar .navlinks form .btn{
+   margin-left: 295px;
+   margin-bottom: 20px;
+
+ }
+
+ .navbar .navlinks form .btn :is(input, a){
+   width: 90px;
+   cursor: pointer;
+   height: 30px;
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+ }
+
+ #green {
+   background-color: rgb(121, 192, 13);
+   border: none;
+   border-radius: 10px;
+ }
+
+ #red {
+   background-color: rgb(240, 18, 18);
+   border: none;
+   border-radius: 10px;
+ }
+
+ #choix {
+   width: 480px; 
+   height: 30px;
+   margin-top: 20px;
+   margin-bottom: 20px;
+   border: #d8cfcf  1px solid;
+   border-radius: 10px;
+   
+
+ }
